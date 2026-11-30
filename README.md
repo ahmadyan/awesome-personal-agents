@@ -26,6 +26,7 @@ Agents you install and run yourself, on your own machine or server.
 - [Khoj](https://github.com/khoj-ai/khoj) - Self-hostable second brain that answers from the web and your documents and lets you create agents with their own knowledge, persona, and tools. Open source (AGPL-3.0).
 - [Leon](https://github.com/leon-ai/leon) - Long-running open-source personal assistant project, currently focused on a 2.0 developer preview. Open source (MIT).
 - [Letta](https://github.com/letta-ai/letta-code) - Stateful agents, formerly MemGPT, that keep long-term memory and improve over time, with a terminal UI, a self-hostable app server, and chat channels. Open source (Apache-2.0).
+- [life](https://github.com/mattabate/life-distributable) - Self-hosted team of Claude Code agents with roles such as chief of staff, run on an always-on Mac or Linux computer and reached from iPhone, desktop, and web apps over Tailscale, with an approval step before risky actions such as sending email. Open source (MIT).
 - [LobsterAI](https://github.com/netease-youdao/LobsterAI) - NetEase Youdao's desktop agent for office work that operates on your local files and apps. Open source (MIT).
 - [Moltis](https://github.com/moltis-org/moltis) - Persistent personal agent server written in Rust and shipped as one sandboxed binary. Open source (MIT).
 - [nanobot](https://github.com/HKUDS/nanobot) - Lightweight Python framework for a self-hosted personal agent with web, terminal, and chat-app front ends and long-term memory. Open source (MIT).
