@@ -87,6 +87,7 @@ Libraries and bridges that put an agent where your conversations already are.
 - [Claude Code Channels](https://code.claude.com/docs/en/channels) - Pushes chat messages, alerts, and webhooks from an MCP server into a running Claude Code session. Proprietary.
 - [grammY](https://github.com/grammyjs/grammY) - TypeScript framework for Telegram bots. Open source (MIT).
 - [imsg](https://github.com/openclaw/imsg) - Command-line interface to Apple's Messages app that lets an agent send and receive iMessages. macOS. Open source (MIT).
+- [Keiki](https://onkeiki.com/content/imessage-api-for-ai-products) - Hosted platform and iMessage API that puts your own agent, or one built on Keiki, on iMessage and WhatsApp through a remote MCP server, a REST API, or the `@onkeiki/agents` SDK, with a team inbox for stepping into a thread. Proprietary.
 - [mautrix-whatsapp](https://github.com/mautrix/whatsapp) - Matrix puppeting bridge for WhatsApp, part of the mautrix family of bridges for Signal, Telegram, and other networks. Open source (AGPL-3.0).
 - [signal-cli](https://github.com/AsamK/signal-cli) - Unofficial command-line and JSON-RPC interface for Signal. Open source (GPL-3.0).
 - [whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) - Node.js WhatsApp client that drives WhatsApp Web in a headless browser. Open source (Apache-2.0).
