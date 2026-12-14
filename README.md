@@ -53,6 +53,7 @@ Always-on assistants that their makers run for you.
 - [Lindy](https://www.lindy.ai) - Assistant that connects to a team's tools and company knowledge to take on routine work. Proprietary.
 - [Manus](https://manus.im) - General-purpose agent that carries out tasks and automates workflows end to end. Proprietary.
 - [Poke](https://poke.com) - Proactive assistant you text through Apple Messages, WhatsApp, or Telegram, connected to your accounts and services. Proprietary.
+- [Super Agent](https://super-agent.team/) - Always-on agent that links your Mac and Windows computers, runs Claude Code and Codex on them, and can be reached from the web, WeChat, or Telegram. Proprietary.
 
 ## Memory layers
 
